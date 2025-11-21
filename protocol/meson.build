@@ -59,6 +59,8 @@ protocols = {
 	'xdg-output-unstable-v1': wl_protocol_dir / 'unstable/xdg-output/xdg-output-unstable-v1.xml',
 	'ext-transient-seat-v1': wl_protocol_dir / 'staging/ext-transient-seat/ext-transient-seat-v1.xml',
 
+	'ext-foreign-toplevel-state-v1': 'ext-foreign-toplevel-state-v1.xml',
+
 	# Other protocols
 	'drm': 'drm.xml',
 	'input-method-unstable-v2': 'input-method-unstable-v2.xml',
